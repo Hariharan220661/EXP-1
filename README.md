@@ -97,10 +97,16 @@ Substitute the observed values and verify that the total current entering the no
 
 ### A. KVL – Voltage measurements
 
+
 <img width="362" height="457" alt="Screenshot 2026-12-05 171051" src="https://github.com/user-attachments/assets/b2224be1-adf6-4a4b-b4af-d873204254e9" />
 
+
+
 ### B. KCL – Current measurements
+
+
 <img width="360" height="627" alt="Screenshot 2026-12-05 171115" src="https://github.com/user-attachments/assets/3b4315c3-5baa-419a-8068-6c6ac34399fa" />
+
 
 
 ## RESULT
